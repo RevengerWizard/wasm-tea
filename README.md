@@ -1,4 +1,6 @@
-# [revengerwizard.github.io/wasm-tea/](https://revengerwizard.github.io/wasm-tea/)
+# [teascript.org/play](https://teascript.org/play)
+
+Now available directly in the Teascript website!
 
 ## Teascript WASM
 
